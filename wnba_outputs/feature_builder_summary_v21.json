@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-12-01T00:13:07.047646+00:00",
+  "created_at_utc": "2026-12-02T09:10:00.622906+00:00",
   "status": "OK",
   "version": "v21",
   "rows": {
@@ -17,7 +17,7 @@
     "official_mobile_dreb_allowed_rankings_v21": 15,
     "odds_totals_latest_v21": 0,
     "sdv_wnba_team_boxscores": 708,
-    "sdv_wnba_player_boxscores": 15,
+    "sdv_wnba_player_boxscores": 8593,
     "sdv_wnba_pbp": 144409,
     "projections_with_stakes": 6,
     "recommended_bets": 2
