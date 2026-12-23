@@ -1,6 +1,6 @@
 WNBA EDGE LAB - V21.2 FORMULA CANDIDATE
 ======================================================
-Created: 2026-12-22T18:05:29.324594+00:00
+Created: 2026-12-23T18:01:21.786972+00:00
 
 Status: NOT APPLIED
 
