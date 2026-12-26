@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-12-25T17:54:54.168630+00:00",
+  "created_at_utc": "2026-12-26T16:58:37.720317+00:00",
   "status": "OK",
   "version": "v21.9",
   "purpose": "Validate advisory scores, labels, risk flags, and candidates against results/CLV before any formula change.",
