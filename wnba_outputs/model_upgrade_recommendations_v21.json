@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-12-28T21:37:58.575017+00:00",
+  "created_at_utc": "2026-12-29T18:59:41.252896+00:00",
   "status": "OK",
   "rows": {
     "recommendations": 8,
@@ -30,7 +30,7 @@
   },
   "top_priorities": [
     {
-      "created_at_utc": "2026-12-28T21:37:58.572524+00:00",
+      "created_at_utc": "2026-12-29T18:59:41.249520+00:00",
       "priority": 1,
       "area": "data",
       "title": "Promote official WNBA mobile data to primary model source",
@@ -41,7 +41,7 @@
       "owner": "model"
     },
     {
-      "created_at_utc": "2026-12-28T21:37:58.573250+00:00",
+      "created_at_utc": "2026-12-29T18:59:41.250558+00:00",
       "priority": 1,
       "area": "execution",
       "title": "Separate model signal quality from execution fill quality",
@@ -52,7 +52,7 @@
       "owner": "model"
     },
     {
-      "created_at_utc": "2026-12-28T21:37:58.573255+00:00",
+      "created_at_utc": "2026-12-29T18:59:41.250565+00:00",
       "priority": 1,
       "area": "hermes",
       "title": "Keep Hermes in manual approval during model upgrade",
@@ -63,7 +63,7 @@
       "owner": "hermes"
     },
     {
-      "created_at_utc": "2026-12-28T21:37:58.572546+00:00",
+      "created_at_utc": "2026-12-29T18:59:41.249540+00:00",
       "priority": 1,
       "area": "market",
       "title": "Market feature table missing",
@@ -74,7 +74,7 @@
       "owner": "model"
     },
     {
-      "created_at_utc": "2026-12-28T21:37:58.572730+00:00",
+      "created_at_utc": "2026-12-29T18:59:41.249799+00:00",
       "priority": 1,
       "area": "projection",
       "title": "Introduce V21 feature audit before changing projected total formula",
