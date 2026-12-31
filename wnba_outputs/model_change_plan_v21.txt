@@ -1,6 +1,6 @@
 WNBA EDGE LAB - V21 MODEL CHANGE PLAN
 ====================================================
-Created: 2026-12-30T23:24:17.778214+00:00
+Created: 2026-12-31T18:56:15.367270+00:00
 
 Safety:
 - No formula changes applied.
