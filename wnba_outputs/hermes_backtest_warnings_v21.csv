@@ -1,2 +1,2 @@
 created_at_utc,severity,source,message
-2026-12-31T18:56:15.615088+00:00,medium,model_backtester_v21_2,3 candidates missing or insufficient. See model_backtest_v21.csv.
+2027-01-01T18:59:17.682170+00:00,medium,model_backtester_v21_2,3 candidates missing or insufficient. See model_backtest_v21.csv.
